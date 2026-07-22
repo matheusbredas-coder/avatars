@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avatar Report — FILL_TITLE</title>
+<style>
+  :root { --ink:#1b1b2f; --muted:#5b5b6b; --line:#ececf3; --card:#ffffff;
+          --bg:#f7f7fb; --g1:#3b28cc; --g2:#e6007a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:960px; margin:0 auto; padding:48px 24px 80px; }
+  h1 { font-size:40px; font-weight:800; margin:0 0 4px;
+       background:linear-gradient(90deg,var(--g1),var(--g2));
+       -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .subtitle { color:var(--muted); margin:0 0 40px; font-size:15px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:16px;
+            padding:28px 28px 8px; margin:0 0 24px; box-shadow:0 1px 2px rgba(20,20,50,.04); }
+  section > h2 { font-size:24px; font-weight:800; margin:0 0 16px;
+                 background:linear-gradient(90deg,var(--g1),var(--g2));
+                 -webkit-background-clip:text; background-clip:text; color:transparent; }
+  table { width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px; }
+  th { text-align:left; font-weight:700; padding:10px 12px; border-bottom:2px solid var(--line); }
+  td { padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  tr:nth-child(even) td { background:#fafaff; }
+  blockquote { margin:6px 0 14px; padding:8px 14px; border-left:3px solid var(--g2);
+               color:#3a3a4a; background:#fbf3f8; border-radius:6px; font-style:italic; }
+  .src { color:var(--muted); font-size:12px; font-style:normal; }
+  .inferred { color:#a05a00; font-size:12px; font-weight:600; }
+  .score { font-weight:800; color:var(--g1); white-space:nowrap; }
+  ul { margin:6px 0 18px; padding-left:20px; }
+  li { margin:6px 0; }
+  .avoid { color:#c0143c; } .use { color:#0a8f43; }
+  @media print { body{background:#fff;} section{box-shadow:none; break-inside:avoid;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>FILL_PERSONA_NAME</h1>
+  <p class="subtitle">FILL_OFFER · FILL_AUDIENCE · Researched FILL_DATE</p>
+
+  <!-- FILL: Section 1 — Avatar Snapshot. <section><h2>Avatar Snapshot</h2> prose + blockquote </section> -->
+  <!-- FILL: Section 2 — Psychographics. <section><h2>Psychographics</h2> table Dimension|Detail|Evidence </section> -->
+  <!-- FILL: Section 3 — Problems & Pains. <section><h2>Problems &amp; Pains</h2> ordered list, each with blockquote </section> -->
+  <!-- FILL: Section 4 — Desired Outcomes. <section><h2>Desired Outcomes</h2> table Desire|Emotional Intensity|Evidence, use <span class="score"> -->
+  <!-- FILL: Section 5 — Experiences / Lived Moments. <section><h2>Experiences / Lived Moments</h2> scene bullets + blockquote -->
+  <!-- FILL: Section 6 — Failed Solutions. <section><h2>Failed Solutions</h2> table Attempt|Why It Failed -->
+  <!-- FILL: Section 7 — Common Objections. <section><h2>Common Objections</h2> bullets + blockquote -->
+  <!-- FILL: Section 8 — ICP Language Analysis. <section><h2>ICP Language Analysis</h2> Natural Tone / Emotional Style / Vocabulary / Copywriting Tips table with .avoid/.use -->
+  <!-- FILL: Section 9 — Sources. <section><h2>Sources</h2> grouped links -->
+</div>
+</body>
+</html>
