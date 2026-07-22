@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arquétipos de Compra — FILL_TITLE</title>
+<style>
+  :root { --ink:#1b1b2f; --muted:#5b5b6b; --line:#ececf3; --card:#ffffff;
+          --bg:#f7f7fb; --g1:#3b28cc; --g2:#e6007a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:960px; margin:0 auto; padding:48px 24px 80px; }
+  h1 { font-size:40px; font-weight:800; margin:0 0 4px;
+       background:linear-gradient(90deg,var(--g1),var(--g2));
+       -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .subtitle { color:var(--muted); margin:0 0 8px; font-size:15px; }
+  .method { color:var(--muted); font-size:13px; margin:0 0 40px; padding:10px 14px;
+            border-left:3px solid var(--line); background:#fbfbff; border-radius:6px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:16px;
+            padding:28px 28px 8px; margin:0 0 24px; box-shadow:0 1px 2px rgba(20,20,50,.04); }
+  section > h2 { font-size:24px; font-weight:800; margin:0 0 16px;
+                 background:linear-gradient(90deg,var(--g1),var(--g2));
+                 -webkit-background-clip:text; background-clip:text; color:transparent; }
+  section > h3 { font-size:15px; font-weight:800; letter-spacing:.02em; text-transform:uppercase;
+                 color:var(--muted); margin:18px 0 6px; }
+  .avatar-tag { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em;
+                text-transform:uppercase; color:var(--g1); margin:0 0 2px; }
+  table { width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:15px; }
+  th { text-align:left; font-weight:700; padding:10px 12px; border-bottom:2px solid var(--line); }
+  td { padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  tr:nth-child(even) td { background:#fafaff; }
+  blockquote { margin:6px 0 14px; padding:8px 14px; border-left:3px solid var(--g2);
+               color:#3a3a4a; background:#fbf3f8; border-radius:6px; font-style:italic; }
+  ul { margin:6px 0 18px; padding-left:20px; }
+  li { margin:6px 0; }
+  .badges { margin:2px 0 14px; }
+  .emotion, .stage { display:inline-block; font-size:12px; font-weight:700; border-radius:999px;
+                     padding:4px 12px; margin:0 6px 6px 0; }
+  .emotion { color:#fff; background:linear-gradient(90deg,var(--g1),var(--g2)); }
+  .stage { color:var(--g1); background:#efeaff; border:1px solid #ddd3ff; }
+  .objections { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:6px 0 18px; }
+  .objections .grp { border:1px solid var(--line); border-radius:12px; padding:12px 16px; background:#fbfbff; }
+  .objections .grp h4 { margin:0 0 6px; font-size:13px; text-transform:uppercase; letter-spacing:.03em; color:var(--g2); }
+  .objections ul { margin:0; }
+  .diff { border-left:3px solid var(--g1); background:#f4f2ff; border-radius:8px;
+          padding:12px 16px; margin:6px 0 16px; }
+  @media (max-width:640px) { .objections { grid-template-columns:1fr; } }
+  @media print { body{background:#fff;} section{box-shadow:none; break-inside:avoid;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>FILL_TITLE</h1>
+  <p class="subtitle">FILL_OFFER · FILL_AUDIENCE · FILL_DATE</p>
+  <p class="method">Método: 3 arquétipos psicológicos distintos — três motivações diferentes, não três idades. Falas e pensamentos são a voz do avatar (síntese fiel ao vocabulário real da pesquisa), não citações de fonte. A base de evidências de cada arquétipo está em "Base na Pesquisa", ao final.</p>
+
+  <!-- FILL: Análise de Mercado (comes BEFORE the avatars) —
+  <section>
+    <h2>Análise de Mercado</h2>
+    <h3>Quem realmente compra</h3> <p>…</p>
+    <h3>Quem influencia a compra</h3> <p>…</p>
+    <h3>Quem parece comprador, mas não é</h3> <p>…</p>
+    <h3>Emoções recorrentes</h3> <p>…</p>
+    <h3>Objeções recorrentes</h3> <p>…</p>
+    <h3>Desejos recorrentes</h3> <p>…</p>
+    <h3>Padrões psicológicos</h3> <p>…</p>
+    <h3>Segmentos naturais</h3> <p>…</p>
+    <h3>Os 3 arquétipos escolhidos</h3> <p>Por que estes 3 e não os outros …</p>
+  </section>
+  -->
+
+  <!-- =====================================================================
+       Repeat ONE <section> per avatar (3 total), following the block below.
+       Then one final <section> for "Base na Pesquisa".
+       Use <blockquote> for each "fala" and "pensamento" line (one per <blockquote>,
+       or a bulleted list inside a blockquote). Use the .objections grid for the four
+       objection groups, and the .diff callout for "Diferenças Para os Outros Avatares".
+       ===================================================================== -->
+
+  <!-- FILL: AVATAR 1 — copy this skeleton, fill every subsection:
+  <section>
+    <span class="avatar-tag">Avatar 1</span>
+    <h2>Nome do Arquétipo</h2>
+    <div class="badges">
+      <span class="emotion">Emoção dominante: …</span>
+      <span class="stage">Estágio: …</span>
+    </div>
+    <h3>Resumo Executivo</h3> <p>…</p>
+    <h3>Perfil Geral</h3> <ul><li>Nome fictício: …</li> … <li>Faixa de renda: …</li></ul>
+    <h3>Momento de Vida</h3> <p>…</p>
+    <h3>Dor Aparente</h3> <p>…</p>
+    <h3>Dor Real</h3> <p>…</p>
+    <h3>Desejo Aparente</h3> <p>…</p>
+    <h3>Desejo Profundo</h3> <p>…</p>
+    <h3>Como Essa Pessoa Fala</h3> <blockquote>"…"</blockquote> … (≥10)
+    <h3>Pensamentos Que Nunca Compartilha</h3> <blockquote>"…"</blockquote> … (≥10)
+    <h3>Maiores Medos</h3> <ul><li><strong>…</strong> — …</li> … (5)</ul>
+    <h3>Maiores Desejos</h3> <ul><li><strong>…</strong> — …</li> … (5)</ul>
+    <h3>O Que Já Tentou</h3> <p>…</p>
+    <h3>O Que a Impede de Comprar</h3>
+    <div class="objections">
+      <div class="grp"><h4>Emocionais</h4><ul><li>…</li></ul></div>
+      <div class="grp"><h4>Racionais</h4><ul><li>…</li></ul></div>
+      <div class="grp"><h4>Financeiras</h4><ul><li>…</li></ul></div>
+      <div class="grp"><h4>Sociais</h4><ul><li>…</li></ul></div>
+    </div>
+    <h3>O Que Faz Ela Comprar</h3> <p>…</p>
+    <h3>Linguagem</h3>
+    <p><strong>Palavras que usa:</strong> …</p>
+    <p><strong>Palavras que rejeita:</strong> …</p>
+    <p><strong>Como o copywriter deve falar:</strong> …</p>
+    <h3>Diferenças Para os Outros Avatares</h3>
+    <div class="diff">…</div>
+  </section>
+  -->
+
+  <!-- FILL: AVATAR 2 — same skeleton as Avatar 1 (span class="avatar-tag">Avatar 2</span>) -->
+  <!-- FILL: AVATAR 3 — same skeleton as Avatar 1 (span class="avatar-tag">Avatar 3</span>) -->
+
+  <!-- FILL: Base na Pesquisa —
+  <section>
+    <h2>Base na Pesquisa</h2>
+    <h3>Avatar 1 — Nome</h3> <p>Padrões/citações que o sustentam …</p>
+    <h3>Avatar 2 — Nome</h3> <p>…</p>
+    <h3>Avatar 3 — Nome</h3> <p>…</p>
+    <p><em>Nota de robustez:</em> o que é síntese/inferência e quão forte foi o sinal.</p>
+  </section>
+  -->
+</div>
+</body>
+</html>
