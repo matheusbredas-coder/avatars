@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dossiê Psicológico — FILL_TITLE</title>
+<style>
+  :root { --ink:#1b1b2f; --muted:#5b5b6b; --line:#ececf3; --card:#ffffff;
+          --bg:#f7f7fb; --g1:#3b28cc; --g2:#e6007a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:960px; margin:0 auto; padding:48px 24px 80px; }
+  h1 { font-size:40px; font-weight:800; margin:0 0 4px;
+       background:linear-gradient(90deg,var(--g1),var(--g2));
+       -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .subtitle { color:var(--muted); margin:0 0 8px; font-size:15px; }
+  .method { color:var(--muted); font-size:13px; margin:0 0 32px; padding:10px 14px;
+            border-left:3px solid var(--line); background:#fbfbff; border-radius:6px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:16px;
+            padding:28px 28px 12px; margin:0 0 24px; box-shadow:0 1px 2px rgba(20,20,50,.04); }
+  section > h2 { font-size:23px; font-weight:800; margin:0 0 16px;
+                 background:linear-gradient(90deg,var(--g1),var(--g2));
+                 -webkit-background-clip:text; background-clip:text; color:transparent; }
+  section > h2 .num { -webkit-text-fill-color:var(--muted); color:var(--muted); font-size:15px;
+                      font-weight:700; margin-right:8px; }
+  section > h3 { font-size:14px; font-weight:800; letter-spacing:.02em; text-transform:uppercase;
+                 color:var(--muted); margin:16px 0 6px; }
+  p { margin:0 0 12px; }
+  ul { margin:6px 0 16px; padding-left:20px; } li { margin:5px 0; }
+  blockquote { margin:6px 0 12px; padding:8px 14px; border-left:3px solid var(--g2);
+               color:#3a3a4a; background:#fbf3f8; border-radius:6px; font-style:italic; }
+  .mono { white-space:pre-wrap; font-style:italic; color:#33333f; background:#fbfbff;
+          border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin:6px 0 16px; }
+  .cols { columns:2; column-gap:28px; } .cols li { break-inside:avoid; }
+  ol.headlines { columns:2; column-gap:28px; padding-left:20px; } ol.headlines li { break-inside:avoid; margin:6px 0; }
+  .objections { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; margin:6px 0 16px; }
+  .objections .grp { border:1px solid var(--line); border-radius:12px; padding:12px 16px; background:#fbfbff; }
+  .objections .grp h4 { margin:0 0 6px; font-size:13px; text-transform:uppercase; letter-spacing:.03em; color:var(--g2); }
+  .objections ul { margin:0; }
+  .toc { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px 24px; margin:0 0 24px; }
+  .toc h2 { font-size:15px; text-transform:uppercase; letter-spacing:.03em; color:var(--muted); margin:0 0 10px; }
+  .toc ol { columns:2; column-gap:28px; margin:0; padding-left:22px; font-size:14px; }
+  .toc a { color:var(--g1); text-decoration:none; } .toc a:hover { text-decoration:underline; }
+  @media (max-width:640px) { .cols, ol.headlines, .toc ol { columns:1; } }
+  @media print { body{background:#fff;} section{box-shadow:none; break-inside:avoid;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>FILL_TITLE</h1>
+  <p class="subtitle">FILL_OFFER · FILL_AUDIENCE · Arquétipo de origem: FILL_ARCHETYPE · FILL_DATE</p>
+  <p class="method">Documento de profundidade máxima. Falas, pensamentos, buscas e monólogo são a voz do avatar (síntese fiel ao vocabulário real da pesquisa), não citações de fonte. Inferências são altamente prováveis e coerentes com idade/renda/profissão/cultura/momento de vida; onde o sinal é fraco, fica implícito. Base de evidências ao final.</p>
+
+  <!-- FILL: Table of contents — <nav class="toc"><h2>Sumário</h2><ol> <li><a href="#s1">Perfil Geral</a></li> … 36 items … </ol></nav> -->
+
+  <!-- =====================================================================
+       One <section id="sN"> per numbered section, 1..36, in order. Pattern:
+         <section id="s1"><h2><span class="num">01</span>Perfil Geral</h2> … </section>
+       Guidance for specific sections:
+         • Deep-prose sections (2–8,15,17–24,28,29,33–35): <h3> sub-labels + <p> prose.
+         • #9 Monólogo Interno: <div class="mono">…≥500 words…</div>
+         • #25 Frases / #26 Pensamentos / #27 Pesquisas Google: <ul class="cols"> with ≥50 <li>
+           (or <blockquote> groups for #25/#26 if you prefer quote styling).
+         • #20 Objeções: <div class="objections"> with 6 .grp blocks
+           (Emocionais, Financeiras, Lógicas, Familiares, Sociais, Tempo).
+         • #32 Headlines: <ol class="headlines"> with 50 <li>, each on a different desire/fear/objection.
+         • #36 Checklist Final: <ul> of check items.
+       ===================================================================== -->
+
+  <!-- FILL: sections 1–36 here, following the pattern above -->
+
+  <!-- FILL: Base na Pesquisa —
+  <section id="base">
+    <h2>Base na Pesquisa</h2>
+    <p>O que é diretamente evidenciado (dores/desejos/objeções/vocabulário) …</p>
+    <p><em>Nota de robustez:</em> o que é inferência altamente provável vs. sinal fraco.</p>
+  </section>
+  -->
+</div>
+</body>
+</html>
